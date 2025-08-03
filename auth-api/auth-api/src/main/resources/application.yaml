@@ -2,17 +2,13 @@ server:
   port: 8080
 
 
-
 spring:
-
   application:
     name: auth-api
-
   datasource:
     url: jdbc:postgresql://localhost:5432/auth_api
     username: postgres
     password: password
-
   jpa:
     show-sql: false
     hibernate:
@@ -23,7 +19,6 @@ spring:
     open-in-view: false
 
 
-
 logging:
   level:
     org:
@@ -31,6 +26,7 @@ logging:
 
 
 base_url: 'http//localhost:${server.port}'
+
 
 security:
   jwt:

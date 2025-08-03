@@ -27,7 +27,7 @@ public class UserController {
     final UserService userService;
 
     @GetMapping()
-    public ResponseEntity<?> allUsers() {
+    public ResponseEntity<List<User>> allUsers() {
 
         List <User> users = userService.allUsers();
         return ResponseEntity.ok(users);
